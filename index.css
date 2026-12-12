@@ -144,3 +144,107 @@
 }
 
 ::selection { background: #6b9f68 !important; color: #f4fff0 !important; }
+
+
+/* Subtle tonal layering: several neighbouring greens, not a single flat green. */
+:root {
+    --forest-950: #0e241c;
+    --forest-925: #11291f;
+    --forest-900: #142d22;
+    --forest-875: #173326;
+    --forest-850: #1a382a;
+    --forest-825: #1d3d2e;
+    --forest-800: #204332;
+    --forest-775: #244936;
+    --forest-750: #284f3a;
+    --forest-700: #2d573f;
+    --forest-650: #356247;
+    --forest-600: #3d6d4e;
+    --forest-550: #477a56;
+    --forest-500: #52865e;
+    --forest-450: #63946a;
+    --forest-400: #78a57a;
+    --forest-300: #a6c39b;
+    --forest-text: #e1edda;
+}
+
+/* Give neighbouring Discord regions their own closely related tones. */
+[class^="panels_"] {
+    background: linear-gradient(135deg, var(--forest-875), var(--forest-900)) !important;
+}
+
+[class^="scroller_"] {
+    background: linear-gradient(155deg, var(--forest-825), var(--forest-875) 55%, var(--forest-900)) !important;
+}
+
+[class^="members_"] {
+    background: linear-gradient(180deg, rgba(40, 79, 58, .88), rgba(29, 61, 46, .94) 48%, rgba(20, 45, 34, .97)) !important;
+}
+
+[class^="title_f"] {
+    background: linear-gradient(100deg, var(--forest-650), var(--forest-600) 42%, var(--forest-800)) !important;
+}
+
+[class^="channelTextArea_"],
+[class^="channelBottomBarArea_"] * {
+    background-color: rgba(48, 99, 69, .52) !important;
+    border-color: rgba(120, 165, 122, .22) !important;
+}
+
+[class^="searchBar_"] {
+    background: linear-gradient(110deg, var(--forest-750), var(--forest-800)) !important;
+}
+
+[class^="searchBar_c"] {
+    background: linear-gradient(110deg, var(--forest-875), var(--forest-900)) !important;
+    color: var(--forest-text) !important;
+}
+
+[class^="children_9"],
+[class^="chatHeaderBar_"] {
+    background: linear-gradient(90deg, var(--forest-875), var(--forest-900) 70%, var(--forest-850)) !important;
+}
+
+[class^="contentRegionScroller__"] {
+    background: linear-gradient(145deg, var(--forest-825), var(--forest-875) 55%, var(--forest-900)) !important;
+}
+
+[class^="iconWrapper_"] {
+    background: var(--forest-650) !important;
+    box-shadow: -12px 0 0 var(--forest-650) !important;
+}
+
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorGreen_"] {
+    background: linear-gradient(135deg, var(--forest-550), var(--forest-600)) !important;
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorGreen_"]:hover {
+    background: linear-gradient(135deg, var(--forest-450), var(--forest-500)) !important;
+}
+
+[class*="selected_"],
+[class*="modeSelected_"] {
+    background: linear-gradient(90deg, rgba(99, 148, 106, .27), rgba(71, 122, 86, .19)) !important;
+}
+
+[class*="interactive_"]:hover,
+[class*="clickable_"]:hover {
+    background: linear-gradient(90deg, rgba(120, 165, 122, .19), rgba(82, 134, 94, .14)) !important;
+}
+
+[class*="input_"],
+input,
+textarea {
+    border-color: rgba(120, 165, 122, .30) !important;
+}
+
+[class*="divider_"] {
+    border-color: rgba(120, 165, 122, .18) !important;
+}
+
+::selection {
+    background: var(--forest-500) !important;
+    color: #f3f8ed !important;
+}
