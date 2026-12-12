@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": " UI Restyler",
-  "version": "1.0",
-  "description": "Applies a custom stylesheet to dc Web.",
+  "name": "UI Restyler",
+  "version": "1.1",
+  "description": "Applies a green forest-inspired custom stylesheet to Discord Web.",
   "action": {
     "default_popup": "extension.html",
     "default_title": "UI Restyler"
@@ -19,7 +19,7 @@
   ],
   "web_accessible_resources": [
     {
-      "resources": ["background1.png" , "pixel.ttf"],
+      "resources": ["wallpaper.svg", "pixel.ttf"],
       "matches": ["https://discord.com/*"]
     }
   ]
