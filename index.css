@@ -6,6 +6,20 @@
     font-display: swap;
 }
 
+/* Forest palette: deep pine, moss and soft fern green. */
+:root {
+    --forest-900: #10271f;
+    --forest-850: #163328;
+    --forest-800: #1b3d30;
+    --forest-700: #24513c;
+    --forest-600: #326b4b;
+    --forest-500: #4c8b5d;
+    --forest-400: #78aa79;
+    --forest-300: #a5c99a;
+    --forest-glass: rgba(35, 91, 59, .48);
+    --forest-hover: rgba(115, 174, 112, .20);
+}
+
 [class^="trailing_"] {
     position: absolute !important;
     top: 10px !important;
@@ -17,102 +31,116 @@
 }
 
 [class^="scrollerContent_"] {
-    background: url("chrome-extension://__MSG_@@extension_id__/background1.png") !important;
-    background-size: cover !important;
-    background-repeat: repeat !important;
-    background-position: center !important;
-    background-color: transparent !important;
-    /* Forces any default color out */
+    background: url("chrome-extension://__MSG_@@extension_id__/wallpaper.svg") center / cover no-repeat fixed !important;
+    background-color: var(--forest-900) !important;
 }
 
 [class^="scrollerInner_"] {
-    backdrop-filter: blur(20px) brightness(95%) !important;
+    backdrop-filter: blur(16px) brightness(88%) saturate(115%) !important;
 }
 
-[class^="title_c"] {
-    display: none !important;
-}
+[class^="title_c"] { display: none !important; }
 
 [class^="title_f"] {
-    background: linear-gradient(90deg, #3d5cc0 25%, #151f42 50%) !important;
+    background: linear-gradient(90deg, rgba(58, 112, 69, .96), rgba(16, 39, 31, .96)) !important;
 }
 
-[class^="toolbar_9"]* {
+[class^="toolbar_9"] * {
     box-shadow: none !important;
-    background: #000 !important;
+    background-color: transparent !important;
 }
 
 [class^="members_"] {
-    /* background:radial-gradient(circle at 50% 50%, #3d5cc07e, #151f427f) !important; */
-    background: linear-gradient(#2437c614 60%, #2437c6e6) !important;
-    border-radius: 0px !important;
+    background: linear-gradient(180deg, rgba(27, 61, 48, .78), rgba(16, 39, 31, .94)) !important;
+    border-radius: 0 !important;
 }
 
-[class^="member_"] > div {
-    margin: 5px 10px !important;
-}
+[class^="member_"] > div { margin: 5px 10px !important; }
 
-[class^="container_91"]{
-    border-radius :0px !important;
-}
+[class^="container_91"] { border-radius: 0 !important; }
 
 [class^="message_5"]:hover {
-    background-color: rgba(255, 0, 25, 0.322) !important;
+    background-color: rgba(121, 177, 112, .20) !important;
 }
 
 [class^="panels_"] {
-    background: #1A152E !important;
+    background: rgba(16, 39, 31, .96) !important;
 }
 
 [class^="scroller_"] {
-    background: #25185a !important;
+    background: rgba(24, 55, 41, .88) !important;
 }
 
-[class^="channelBottomBarArea_"]* {
-    background: #2437c67a !important;
-    font-family: "cascadia code" !important;
-}
-
+[class^="channelBottomBarArea_"] *,
 [class^="channelTextArea_"] {
-    background: #2437c67a !important;
-    font-family: "cascadia code" !important;
+    background-color: var(--forest-glass) !important;
+    font-family: "Cascadia Code", monospace !important;
 }
 
-[class^="username_"]{
+[class^="username_"] {
     font-family: 'Minecraft', 'Press Start 2P', monospace !important;
     font-weight: 600 !important;
     letter-spacing: 1.75px !important;
 }
 
 [class^="searchBar_"] {
-    background: #25185a  !important;
+    background: rgba(27, 61, 48, .95) !important;
 }
 
 [class^="searchBar_c"] {
-    background:  #1A152E !important;
-    color: #fff !important;
+    background: rgba(16, 39, 31, .98) !important;
+    color: #edf7e9 !important;
 }
 
-[class^="children_9"]{
-    background: #1A152E !important;
+[class^="children_9"],
+[class^="chatHeaderBar_"] {
+    background: rgba(16, 39, 31, .94) !important;
 }
 
 [class^="contentRegionScroller__"] {
-    background: #25185a !important;
+    background: rgba(24, 55, 41, .96) !important;
 }
 
 [class^="iconWrapper_"] {
-    color:#000 !important;
-    background: #000 !important;
+    color: #d8ebd1 !important;
+    background: var(--forest-700) !important;
     border-top-right-radius: 5px !important;
     border-bottom-right-radius: 5px !important;
-    box-shadow: -12px 0px 0px #000 !important;
+    box-shadow: -12px 0 0 var(--forest-700) !important;
 }
 
 [class^="childContainer_"] {
-    border:#000 1px #1A152E !important;
+    border: 1px solid var(--forest-600) !important;
 }
 
-[class^="chatHeaderBar_"] {
-    background: #1a152e !important;
+/* Broad Discord surface and interaction accents. */
+[class*="sidebar_"],
+[class*="container_"],
+[class*="standardSidebarView"],
+[class*="contentRegion_"],
+[class*="chat_"],
+[class*="membersWrap_"] {
+    scrollbar-color: var(--forest-500) var(--forest-900);
 }
+
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorGreen_"] {
+    background: var(--forest-600) !important;
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorGreen_"]:hover {
+    background: var(--forest-500) !important;
+}
+
+[class*="selected_"],
+[class*="modeSelected_"] {
+    background: rgba(95, 151, 91, .25) !important;
+}
+
+[class*="interactive_"]:hover,
+[class*="clickable_"]:hover {
+    background-color: var(--forest-hover) !important;
+}
+
+::selection { background: #6b9f68 !important; color: #f4fff0 !important; }
