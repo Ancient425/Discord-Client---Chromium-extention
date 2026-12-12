@@ -31,7 +31,7 @@
 }
 
 [class^="scrollerContent_"] {
-    background: url("chrome-extension://__MSG_@@extension_id__/wallpaper.svg") center / cover no-repeat fixed !important;
+    background: url("chrome-extension://__MSG_@@extension_id__/34268d46-landscape-pixel-art-compressed.jpg") center / cover no-repeat fixed !important;
     background-color: var(--forest-900) !important;
 }
 
