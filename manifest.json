@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "UI Restyler",
+  "name": "Discord Client Restyler",
   "version": "1.1",
-  "description": "Applies a green forest-inspired custom stylesheet to Discord Web.",
+  "description": "Forest Green ~ main",
   "action": {
     "default_popup": "extension.html",
     "default_title": "UI Restyler"
