@@ -233,3 +233,13 @@ textarea {
     background: var(--forest-500) !important;
     color: #f3f8ed !important;
 }
+
+[class^="contentRegionScroller__"] {
+    background: var(--forest-900) !important;
+}
+
+[class^="childContainer_"] {
+    border: 1px solid var(--forest-900) !important;
+
+    background: var(--forest-glass) !important;
+}
