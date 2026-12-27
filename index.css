@@ -17,7 +17,7 @@
 }
 
 [class^="scrollerContent_"] {
-    background: url("chrome-extension://__MSG_@@extension_id__/background1.png") !important;
+    background: url("chrome-extension://__MSG_@@extension_id__/background1.jpg") !important;
     background-size: cover !important;
     background-repeat: repeat !important;
     background-position: center !important;
