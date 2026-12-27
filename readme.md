@@ -23,8 +23,4 @@ How to use :-
 
 Images : 
 
-<img width="1845" height="928" alt="image" src="https://github.com/user-attachments/assets/c15b2deb-7d38-4105-bb5e-68d9274c5893" />
-<img width="1839" height="933" alt="image" src="https://github.com/user-attachments/assets/d2ff067d-5844-4d38-a4a5-61be8cbb32a6" />
-<img width="1841" height="935" alt="image" src="https://github.com/user-attachments/assets/e1a74066-e425-420a-836e-779da1d47ab4" />
-
-
+TO BE COMPLEATED
