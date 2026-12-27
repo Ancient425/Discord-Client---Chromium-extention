@@ -1,110 +1,376 @@
+
+/* =========================================================
+   DISCORD CUSTOM THEME
+   Midnight Forest | Blue + Cyan + Purple
+	formatting and comments done by ai rest by me	
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   01. COLOUR VARIABLES
+   --------------------------------------------------------- */
+
+:root {
+    /* Primary backgrounds */
+    --bg-midnight: #061827;
+    --bg-deep: #0B2942;
+    --bg-navy: #103653;
+    --bg-ocean: #104B78;
+
+    /* Blue shades */
+    --blue-dark: #1769B4;
+    --blue-main: #2389C9;
+    --blue-light: #369FD0;
+
+    /* Cyan shades */
+    --cyan-main: #63C5E5;
+    --cyan-light: #83D5ED;
+    --cyan-pale: #C0F0FA;
+
+    /* Purple accent */
+    --purple-dark: #49356F;
+    --purple-main: #7656A6;
+    --purple-light: #A38BCB;
+
+    /* Text */
+    --text-primary: #E8F7FC;
+    --text-secondary: #A8C9DA;
+    --text-muted: #7295AA;
+
+    /* Transparent backgrounds */
+    --glass-dark: rgba(6, 24, 39, 0.78);
+    --glass-blue: rgba(16, 75, 120, 0.45);
+    --glass-cyan: rgba(99, 197, 229, 0.12);
+    --glass-purple: rgba(118, 86, 166, 0.16);
+
+    /* Borders and shadows */
+    --border-blue: rgba(99, 197, 229, 0.20);
+    --border-purple: rgba(118, 86, 166, 0.30);
+
+    --shadow-blue: rgba(0, 0, 0, 0.35);
+    --shadow-glow: rgba(54, 159, 208, 0.15);
+
+    /* Gradients */
+    --gradient-main:
+        linear-gradient(
+            110deg,
+            var(--bg-deep),
+            var(--bg-midnight)
+        );
+
+    --gradient-header:
+        linear-gradient(
+            90deg,
+            var(--blue-dark),
+            var(--bg-deep) 65%,
+            var(--purple-dark)
+        );
+
+    --gradient-members:
+        linear-gradient(
+            180deg,
+            rgba(35, 137, 201, 0.08),
+            rgba(16, 75, 120, 0.35),
+            rgba(118, 86, 166, 0.20)
+        );
+
+    --gradient-glass:
+        linear-gradient(
+            135deg,
+            rgba(54, 159, 208, 0.15),
+            rgba(6, 24, 39, 0.65),
+            rgba(118, 86, 166, 0.12)
+        );
+}
+
+
+/* ---------------------------------------------------------
+   02. CUSTOM FONTS
+   --------------------------------------------------------- */
+
 @font-face {
     font-family: 'Minecraft';
-    src: url('chrome-extension://__MSG_@@extension_id__/pixel.ttf') format('truetype');
+
+    src: url(
+        'chrome-extension://__MSG_@@extension_id__/pixel.ttf'
+    ) format('truetype');
+
     font-weight: 400;
     font-style: normal;
     font-display: swap;
 }
 
+
+/* ---------------------------------------------------------
+   03. GENERAL GLASS EFFECTS
+   --------------------------------------------------------- */
+
 [class^="trailing_"] {
     position: absolute !important;
+
     top: 10px !important;
     right: 30px !important;
+
     padding: 10px !important;
+
     backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+
+    background: var(--glass-dark) !important;
+
+    border: 1px solid var(--border-blue) !important;
+    border-radius: 50px !important;
+
+    box-shadow: 0 5px 25px var(--shadow-blue) !important;
+
     z-index: 10000 !important;
-    border-radius: 50px;
 }
 
-[class^="scrollerContent_"] {
-    background: url("chrome-extension://__MSG_@@extension_id__/background1.jpg") !important;
-    background-size: cover !important;
-    background-repeat: repeat !important;
-    background-position: center !important;
-    background-color: transparent !important;
-    /* Forces any default color out */
+
+/* ---------------------------------------------------------
+   04. CHAT BACKGROUND / WALLPAPER
+   --------------------------------------------------------- */
+
+/*
+   Keep the outer scrolling containers transparent.
+   Otherwise their solid backgrounds can cover the wallpaper.
+*/
+
+[class^="scroller_"] {
+    background: transparent !important;
 }
 
 [class^="scrollerInner_"] {
     backdrop-filter: blur(20px) brightness(95%) !important;
 }
 
+/* Main wallpaper */
+
+[class^="scrollerContent_"] {
+    min-height: 100% !important;
+
+    background-color: var(--bg-midnight) !important;
+
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(6, 24, 39, 0.10),
+            rgba(6, 24, 39, 0.20)
+        ),
+        url(
+            "chrome-extension://__MSG_@@extension_id__/background.jpg"
+        ) !important;
+
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+
+/* ---------------------------------------------------------
+   05. TOP HEADERS
+   --------------------------------------------------------- */
+
+/* Hide unwanted title */
+
 [class^="title_c"] {
     display: none !important;
 }
 
+/* Main title bars */
+
 [class^="title_f"] {
-    background: linear-gradient(90deg, #3d5cc0 25%, #151f42 50%) !important;
+    background: var(--gradient-header) !important;
+
+    border-bottom: 1px solid var(--border-blue) !important;
 }
 
-[class^="toolbar_9"]* {
-    box-shadow: none !important;
-    background: #000 !important;
+/* Chat header */
+
+[class^="chatHeaderBar_"] {
+    background: var(--bg-deep) !important;
+
+    border-bottom: 1px solid var(--border-blue) !important;
 }
+
+/* Header children */
+
+[class^="children_9"] {
+    background: transparent !important;
+}
+
+
+/* ---------------------------------------------------------
+   06. TOOLBAR
+   --------------------------------------------------------- */
+
+[class^="toolbar_9"] {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Toolbar children */
+
+[class^="toolbar_9"] * {
+    box-shadow: none !important;
+}
+
+
+/* ---------------------------------------------------------
+   07. MEMBERS SIDEBAR
+   --------------------------------------------------------- */
 
 [class^="members_"] {
-    /* background:radial-gradient(circle at 50% 50%, #3d5cc07e, #151f427f) !important; */
-    background: linear-gradient(#2437c614 60%, #2437c6e6) !important;
-    border-radius: 0px !important;
+    background: var(--gradient-members) !important;
+
+    border-radius: 0 !important;
+
+    border-left: 1px solid var(--border-blue) !important;
 }
+
+/* Individual members */
 
 [class^="member_"] > div {
     margin: 5px 10px !important;
+
+    border-radius: 8px !important;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease !important;
 }
 
-[class^="container_91"]{
-    border-radius :0px !important;
+/* Member hover */
+
+[class^="member_"] > div:hover {
+    background: var(--glass-blue) !important;
 }
+
+/* Member container */
+
+[class^="container_91"] {
+    border-radius: 0 !important;
+}
+
+
+/* ---------------------------------------------------------
+   08. CHAT MESSAGES
+   --------------------------------------------------------- */
+
+/* Message hover */
 
 [class^="message_5"]:hover {
-    background-color: rgba(255, 0, 25, 0.322) !important;
+    background: rgba(54, 159, 208, 0.15) !important;
+
+    border-left: 2px solid var(--cyan-main) !important;
 }
 
-[class^="panels_"] {
-    background: #1A152E !important;
-}
+/* Usernames */
 
-[class^="scroller_"] {
-    background: #25185a !important;
-}
+[class^="username_"] {
+    font-family:
+        'Minecraft',
+        'Press Start 2P',
+        monospace !important;
 
-[class^="channelBottomBarArea_"]* {
-    background: #2437c67a !important;
-    font-family: "cascadia code" !important;
-}
-
-[class^="channelTextArea_"] {
-    background: #2437c67a !important;
-    font-family: "cascadia code" !important;
-}
-
-[class^="username_"]{
-    font-family: 'Minecraft', 'Press Start 2P', monospace !important;
     font-weight: 600 !important;
     letter-spacing: 1.75px !important;
+
+    color: var(--cyan-pale) !important;
 }
 
+
+/* ---------------------------------------------------------
+   09. BOTTOM PANELS
+   --------------------------------------------------------- */
+
+[class^="panels_"] {
+    background: var(--bg-midnight) !important;
+
+    border-top: 1px solid var(--border-blue) !important;
+}
+
+/* Message input area */
+
+[class^="channelBottomBarArea_"] {
+    background: transparent !important;
+    font-family: "Cascadia Code", monospace !important;
+}
+
+[class^="channelBottomBarArea_"] * {
+    font-family: "Cascadia Code", monospace !important;
+}
+
+/* Text input */
+
+[class^="channelTextArea_"] {
+    background: var(--glass-blue) !important;
+
+    border: 1px solid var(--border-blue) !important;
+    border-radius: 12px !important;
+
+    font-family: "Cascadia Code", monospace !important;
+
+    box-shadow: 0 5px 20px var(--shadow-blue) !important;
+}
+
+/* Input focus */
+
+[class^="channelTextArea_"]:focus-within {
+    border-color: var(--cyan-main) !important;
+
+    box-shadow:
+        0 0 15px var(--shadow-glow) !important;
+}
+
+
+/* ---------------------------------------------------------
+   10. SEARCH BAR
+   --------------------------------------------------------- */
+
 [class^="searchBar_"] {
-    background: #25185a  !important;
+    background: var(--bg-navy) !important;
+
+    border: 1px solid var(--border-blue) !important;
+    border-radius: 8px !important;
 }
 
 [class^="searchBar_c"] {
-    background:  #1A152E !important;
-    color: #fff !important;
+    background: var(--bg-deep) !important;
+
+    color: var(--text-primary) !important;
 }
 
-[class^="children_9"]{
-    background: #1A152E !important;
-}
+
+/* ---------------------------------------------------------
+   11. SETTINGS / CONTENT REGIONS
+   --------------------------------------------------------- */
 
 [class^="contentRegionScroller__"] {
-    background: #25185a !important;
+    background: var(--bg-deep) !important;
 }
 
 [class^="childContainer_"] {
-    border:#000 1px #1A152E !important;
+    border: 1px solid var(--border-blue) !important;
+
+    background: var(--glass-dark) !important;
 }
 
-[class^="chatHeaderBar_"] {
-    background: #1a152e !important;
+
+/* ---------------------------------------------------------
+   14. PURPLE ACCENT DETAILS
+   --------------------------------------------------------- */
+
+/* Subtle purple highlights */
+
+[class^="chatHeaderBar_"]:hover {
+    border-bottom-color: var(--border-purple) !important;
+}
+
+/* Purple glass accent */
+
+[class^="panels_"] {
+    box-shadow:
+        0 -4px 20px var(--glass-purple) !important;
 }
